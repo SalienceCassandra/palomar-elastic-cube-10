@@ -1,0 +1,1 @@
+Metadata: {'PalomarSubmission revision': '4c7792e7e9c6f18ecca39492492cdfa99bc32215', 'load_formalization_metadata': 'passed', 'formalization.yaml v0.4 JSON schema': 'passed', 'agreement of main results and alignment with comparator theorem names': 'passed'}

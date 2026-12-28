@@ -1,0 +1,89 @@
+module
+public import Reject
+public import Match10_001_0
+
+@[expose] public section
+set_option shiftLeft.threshold 1000000
+set_option exponentiation.threshold 1000000
+namespace Bulk.Large10_001_0
+set_option maxRecDepth 65536
+set_option maxHeartbeats 200000000
+set_option Elab.async false
+set_option shiftLeft.threshold 1000000
+
+noncomputable def bad : RejectList := [
+(20, 111, 202),
+(20, 211, 402),
+(20, 311, 602),
+(20, 411, 802),
+(22, 111, 200),
+(22, 211, 400),
+(22, 311, 600),
+(22, 411, 800),
+(30, 121, 303),
+(30, 221, 603),
+(30, 321, 903),
+(33, 211, 300),
+(33, 411, 600),
+(33, 611, 900),
+(40, 121, 202),
+(40, 131, 404),
+(40, 221, 402),
+(40, 231, 804),
+(40, 321, 602),
+(40, 421, 802),
+(42, 121, 200),
+(42, 221, 400),
+(42, 321, 600),
+(42, 421, 800),
+(44, 311, 400),
+(44, 611, 800),
+(50, 141, 505),
+(55, 411, 500),
+(60, 131, 202),
+(60, 141, 303),
+(60, 151, 606),
+(60, 231, 402),
+(60, 241, 603),
+(60, 331, 602),
+(60, 341, 903),
+(60, 431, 802),
+(62, 131, 200),
+(62, 231, 400),
+(62, 331, 600),
+(62, 431, 800),
+(63, 221, 300),
+(63, 421, 600),
+(63, 621, 900),
+(66, 511, 600),
+(70, 161, 707),
+(77, 611, 700),
+(80, 141, 202),
+(80, 161, 404),
+(80, 171, 808),
+(80, 241, 402),
+(80, 261, 804),
+(80, 341, 602),
+(80, 441, 802),
+(82, 141, 200),
+(82, 241, 400),
+(82, 341, 600),
+(82, 441, 800),
+(84, 321, 400),
+(84, 621, 800),
+(88, 711, 800),
+(90, 161, 303),
+(90, 181, 909),
+(90, 261, 603),
+(90, 361, 903),
+(93, 231, 300),
+(93, 431, 600),
+(93, 631, 900),
+(99, 811, 900)]
+
+noncomputable def dead : Nat := hexNat% "17d9fffeffeafdfeffffef9e5e5ce20907fc1dcffdd87bffc801f80fe00004060844394304b62effb7b810400f0003f8c3ddf02270028e771c07dfdffec100012ca401d0015000152bf09de81000000014002078019c7efebfbfafffa87549e75802c8153f7fe7d8000f7c4fc5fffc147ff3c209e27980080669e60080a07f99fe67effde68bfdcf7df7d3fe7000e4fe0ffc0260180e00049ff1cffffff9c2039bf83ff00980633800127ff7fffffff3ba7010e4fe1ffc02f53c0e9a6d9ff1cffffff9c2439bf87ff00bd4f33a69b67ff7ffffffe7410e4ffdffc0af53c0e9a6d9ffffffffffd30f84891e4b6119810d5fc16be6fdff1cffffff8129ccc81bd11dfef03ef7737cff92f7677737cff937b5fff93ffe7773fbff9ffff9ddfbfaff9c27f9fff7ff00bd5ffba69be7ff7ffffffe01ae0c003ec1e0f47000000dd783000ff078bd5c00000377afe80459fc7bfc001f451d4f0be069fbcfccdfcbbcbabf5ffbfff9007ba841003e7c5f7bbfa73e14dee7870f97bb7bbffc208aaaab21289614f5dff1b1d30fd9c7f84137e37999c791effc7fff3e4e055dddcea7fb57effceff7fdffe618e007ff3fff3ff37fcfffbebcd82c7fd30c06b3dd1febbff9760aaeaa4b671c943ad7ffcdbffdfffc7f8a4c4b37d9fcef8e1002ab8e6a2940910ebc020777fe7dfe17e2937e7dd17fbbff9d00abee9ebc51e443af77f1dfffdfffc7f8a4f7de7ffdbfa3bffbae4079f3ff560c34fcf7de7ffdbfa3bffbae4079f3ff560c34fc7bff1fffcf9b8157777fedfed5fbff3bfdff7ff9867fffb1efdff2000f2059b3d883ffee3ffe007f402000000003ef67c0f8d34d3f10f9c00018838827e7ae0704820060631e7857fd18024924b45f9e2193f07b5d6c41035e67f19f0c060d7e98db7d6a8ec3f1600000fcef33c8231fa0107e7bf1f861e0781840061b9e1e3c87e083e060c7967b39cce1041f039f04b7f9ce670c028fe7a4c0879a5478e41de36daaff8ba64afff5eb573f8410e6bff5980afd3c069afffffffffffff80600010010706fff0507b88061a8e08883c01b51001a0696e5ff9ee6fb35a2fbc2fbefbd0dbeb9e58a90f3e09aa000981ffffd31b458efe618fffff4c6d163bf9862cefefef7bfffffdffffd01b058efe6182c3e47ffc580c1ddddd9e0a70a01f5bcfef78480c31fc87fe01a0f745faef7e5402a8aa129147010eb5dfc36fff7fff1fe291d9f33ffeecf6100cccfe7d18502fbc7ff7be3cc618341ee8bf5defca805515425228e021d6bbf86dffefffe3fc52763ee4ff8201128141e279c3900003fffe1f87e700bce8000102f00599d210c75cf8f7f1fddfffcf8f7e1fddfffcfcf7f9ffffffc2943ffe093c445611fbff96c0f02018f88387fffce03dc577cff72bbbde0cd7222cef7bfeefffffffffd413ff9ffffffff3b3f1bc7bc61fffffff9feb6df1d21f0fffe2c0f000cccce07ded7dfee67f7bcffe6199fff97f1f0fffe63a8077fa1f577c715ebffefdb6cffb6eff21dd9bbff3efffbf148f6f87fff1f378226667f9befebffff77fbde7ff30cff7fdffff820004c84c1b201e48c357f5f7ffc583dd07fef5e8c491114f7e040bfeffe35028c863f9a8146431f80477b610028c803c07a837515a04e310f87105dfffddfefde7ff900801a3c4c00dafffdeebf77fd7f770adafefdee9f57ec7d7508b04598f9000fce9e10bdddc7fced80804000079e79e1e3c0f03c00000ff83b9ffbb0f7ff9a2ff9caac67ed365502087fa7fe2070318ceee7f71c7043000581997b1c921079e236849af011fa0b8b68b830fed60dfd3eff4fffac0829bec404554b4f63a5eb3f01f9ff80007265d523f3ff0000e47b8ffdcefc386eefb11dd47e7fe0001c8f7fffbbff8fadfff663bac2145267cabc03bc360a68ffffc61dff57d35cffff4af8017b14fbf5d5d96eea7ff7ffffb5ff9c2039bf83ffffdab6f7d965b7ff7fffffffce27ebcf77ffc05b0c4b60e67ff7bdb19ff96dfb0cddddcbfeff47749addffdffffff4dfdffb7f9f0d3019d9eda3fef339c88f87801f39cee7bffecd3fffd7ffff21d7e3ff67ffffcd3fefdefffb21d4440022feab57b8b5cfd7fffffffdbd7fe409fc5bfdfffffffffffffffdff1cffffff903bbe04fff8103bbe04ffffc262fdb97ff1ff1620b73650600b0c4be1fffffffff1fffffdff1cffffffe7eadfedb41bdfff669fffef7fff90ebe3d3edf44ffe07d39ff4441b1e7ffb44c7dc7c3ffff707efebffabeda027b01e9fffda97a5b5bff6fbffff609edfb6db6dcf13ffbffc1eb70906f80f8ff4d3f170ff0e9be9bffa6f9ffdf3f867360f75ef8574d18024925bc35c07c07a69f8fc7ff7cffcffff3feffff9ffb3fbe7ffffe2be78f812493de1f9f23fffef3fdfffffff9d3ff03fafeff7bc24dff97ff9867fe3e7f7e7c8ffffbcff7ffffffe74ffc0febfbfdef0937fe700ffffff873bbdffdddf07fffff7fdfffffffbf3ff77fffeff7bc27dff9e39a82f3fc9820cc7c8403e7cef6f83fff1fffefffffffff9ffbbffef7fbde13cf3cffffffffb4b3ddfeff3da83fffeffffffefef2cf67ebfcf6a0ffffbf8ffa9ffffffff6967bbfdd820cc7c8403e7cec10663e4201f3a7407c0fff8b4ff7ffffffe74ffc0feb79fdef09079e304198f90807ce9f07bfd4faffe3ab6ffff7fbff703f77b9099cf9fe1fffcdfbffe771f317933ffdcd088e5fffdffd70e5ffb7e67febfbfffe1ffff72ffffceeffe21fbbfff1dfd07fbe0fffc1f41d7fcf2ffbccffd7f7fffc3fffee5ffff9ddffc43f77ffe3bfa0ff7c1fff83e83aff9e5ff5987fd8a37ff0619860de24059e7cffc80bfffcffff8f924fe183fe59fce73fc6ddc5b6dfb819552d2e8e8bed0ed11fab3c7455df9f7efbeffd3ff9ff3cfdfc978b1707deefbfc3be8bfff3ffd339cedcfed58d5ff66fffff9ff9fffffffb4fffffffda7fffffdffecfe27fdffffffcdf33fffffffeffe671389ffafbffc5d1c78619f800048041ec269e076c6330feff7fe17ffffd2effffffeffdfdffbfdf7e71ddcd607ffffffffe7c9fa6298bf9bdf6b7caf7caf1c1e0003fb801b7f8dbd541fa7c4824800818e08dadfbffc2d7f7f67ffee3ab97fb1aff63be8cea8d0082783c36f8f07d757506f0040413c98801398787866e405f205c47304230008a191604e7f1802c52dbb0273fa7e6c4782019f42ef3ef797350819061dc3f4e129bbf939820018447f7efff3bdfdfdfffff9eee7fec6ffd8efa41c0006c01ffdfeadcff99867fcc618c662ffd998c198318e333ff3dffffff9e7ffd20e0001600fdcff56e7fccc33fe6008423100e880608c10c5118af98c3d0f3cf3febe9f99b85d8207ff01b8667f053c37fff278f7e66e1742a5ffc06e37bf815f1c5fcc3fefc35c021807b5c03609839bfbfdff85ffefe4bbfdb7dfa876250ec5ef7ff841fffa7ff9e3dfff5ff5f7fdffdeaf33ea671dc000017f2771ffe403e64cfbfffff8f7fdfd977f97777fff61ffec2ec03067ffefff7df3cf3ffbffb7ec48f571a810855338c0000efa01df402380410008063d00081b4800300c1ce1ff7f800fee091504fff3fce3fffeff3f443c2f0900004082f00240900004082f0124383cff38ffffbfc9f83cff7affffffc9c03216bfef5fc224302008102000"
+
+theorem rejectValid : validRejects 10 bad = true := by decide +kernel
+theorem rejectEq : rejected 10 bad (fixed 10 0 0 1 block) = dead := by decide +kernel
+
+end Bulk.Large10_001_0

@@ -1,0 +1,15 @@
+ElasticCube.upper10 : Upper 10 190
+'ElasticCube.upper10' depends on axioms: [propext, Classical.choice, Quot.sound]
+independent_statement10 (S : Finset Pt) :
+  (∀ p ∈ S, p.x < 10 ∧ p.y < 10 ∧ p.z < 10) →
+    (∀ p ∈ S,
+        ∀ q ∈ S,
+          ∀ r ∈ S,
+            p ≠ q →
+              p ≠ r →
+                q ≠ r →
+                  ¬∃ t,
+                      ↑r.x - ↑p.x = t * (↑q.x - ↑p.x) ∧
+                        ↑r.y - ↑p.y = t * (↑q.y - ↑p.y) ∧ ↑r.z - ↑p.z = t * (↑q.z - ↑p.z)) →
+      S.card ≤ 190
+'independent_statement10' depends on axioms: [propext, Classical.choice, Quot.sound]

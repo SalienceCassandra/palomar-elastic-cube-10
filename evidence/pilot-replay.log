@@ -1,0 +1,22 @@
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+Match10_034_0 47.11 s 0
+Reject10_034_0 6.13 s 0
+Wire10_034_0 53.93 s 0
+Weights10_034_0 6.85 s 0
+Select10_034_0 57.89 s 0
+Check10_034_0 8.43 s 0
+Close10_034_0 1.51 s 0
+Match10_044_0 49.28 s 0
+Reject10_044_0 16.86 s 0
+Wire10_044_0 98.21 s 0
+Weights10_044_0 12.59 s 0
+Select10_044_0 30.85 s 0
+Check10_044_0 13.04 s 0
+Close10_044_0 2.77 s 0
+Join10_034 1.8 s 0
+Height10_034 3.6 s 0
+Join10_044 2.48 s 0
+Height10_044 6.52 s 0
+'Bulk.Large10_034.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bulk.Large10_044.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+59 local modules checked or reused. Logs are in .verify.

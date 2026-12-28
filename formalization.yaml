@@ -1,0 +1,80 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: v0.4
+project:
+  name: A bound of 190 for the ten by ten by ten lattice cube
+  description: >
+    A set of lattice points in the cube with coordinates from 0 through 9
+    and no three collinear over the reals has size at most 190. The proof
+    enumerates full planar sections with packed Boolean operations, matches
+    them in three perpendicular directions and uses integer line weights
+    to exclude larger configurations.
+  authors:
+    - Cassandra Gustafson
+  responsible_maintainers:
+    - Cassandra Gustafson
+  license: Apache-2.0
+classification:
+  arxiv: [math.CO, math.MG]
+  msc2020: [52C10, 05D99]
+sources:
+  - title: Full layers in the three-dimensional no-three-in-line problem
+    authors: [Cassandra Gustafson]
+    type: private research draft
+    location: Elastic-Cube.pdf, 28 December 2026, counting reduction
+    relationship: adapts
+    note: >
+      The proof uses three full perpendicular sections and a weighted
+      count of the points available for an extension.
+  - title: Improved bounds for the no-three-in-line problem in three-dimensional grids
+    authors: [Ümit Kaan Usta]
+    type: preprint
+    location: Hexagon 2612.03406v1, Theorem 1, 17 December 2026
+    relationship: background
+    id: https://hexagonmath.org/2612.03406v1
+    note: >
+      Concerns full planar sections of three-dimensional grids.
+related_formalizations:
+  - id: https://github.com/umitkaanusta/no-three-in-cube/tree/543976e67e54261f0c513996c91b7c88aa51348c
+    relationship: other
+    note: >
+      Also concerns no-three-in-line bounds for lattice cubes.
+      The present project imports no results from that repository.
+status:
+  scope: >
+    The upper bound 190 holds for arbitrary subsets of the 1000 grid points.
+    Collinear points can have unequal spacings. The claim is an upper bound only.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - {declaration: ElasticCube.upper10, file: Full10.lean, sorry_count: 0}
+automation:
+  methods:
+    - method: agent
+      models: [OpenAI GPT-6]
+      framework: OpenAI Codex
+      tool_setup: Lean 4.37.1, Mathlib, Lake, Python and C++.
+      prompting_notes: >
+        Use elastic mathematics to formalize the bounds and check all
+        finite computations with the Lean kernel.
+  notes: >
+    Cassandra Gustafson directed the inquiry. AI assistance developed the
+    argument, formal proofs, candidate data, tests and exposition. Packed
+    integer literals provide data for the finite checks. No solver output
+    serves as an axiom.
+fidelity:
+  divergences: >
+    This entry concerns the side-ten instance. It makes no claim about
+    sharpness or priority.
+review:
+  status: unchecked
+  notes: >
+    No independent human review or hosted verification is claimed.
+alignment:
+  namespace: ElasticCube
+  statements:
+    - source: Side-ten bound, project README
+      lean: ElasticCube.upper10
+      module: Full10
+      status: proved
+      note: All finite subsets of the cube satisfying the real collinearity constraint have size at most 190.

@@ -1,0 +1,1789 @@
+name = "ElasticCubeBounds"
+version = "1.0.0"
+defaultTargets = ["Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.37.1"
+
+
+
+[[lean_lib]]
+name = "Accept10"
+
+[[lean_lib]]
+name = "Anchor"
+
+[[lean_lib]]
+name = "Assemble"
+
+[[lean_lib]]
+name = "Bridge"
+
+[[lean_lib]]
+name = "Capacity"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Check10_000_0"
+
+[[lean_lib]]
+name = "Check10_000_1"
+
+[[lean_lib]]
+name = "Check10_000_10"
+
+[[lean_lib]]
+name = "Check10_000_11"
+
+[[lean_lib]]
+name = "Check10_000_12"
+
+[[lean_lib]]
+name = "Check10_000_13"
+
+[[lean_lib]]
+name = "Check10_000_14"
+
+[[lean_lib]]
+name = "Check10_000_15"
+
+[[lean_lib]]
+name = "Check10_000_16"
+
+[[lean_lib]]
+name = "Check10_000_2"
+
+[[lean_lib]]
+name = "Check10_000_3"
+
+[[lean_lib]]
+name = "Check10_000_4"
+
+[[lean_lib]]
+name = "Check10_000_5"
+
+[[lean_lib]]
+name = "Check10_000_6"
+
+[[lean_lib]]
+name = "Check10_000_7"
+
+[[lean_lib]]
+name = "Check10_000_8"
+
+[[lean_lib]]
+name = "Check10_000_9"
+
+[[lean_lib]]
+name = "Check10_001_0"
+
+[[lean_lib]]
+name = "Check10_001_1"
+
+[[lean_lib]]
+name = "Check10_001_2"
+
+[[lean_lib]]
+name = "Check10_001_3"
+
+[[lean_lib]]
+name = "Check10_002_0"
+
+[[lean_lib]]
+name = "Check10_002_1"
+
+[[lean_lib]]
+name = "Check10_003_0"
+
+[[lean_lib]]
+name = "Check10_004_0"
+
+[[lean_lib]]
+name = "Check10_011_0"
+
+[[lean_lib]]
+name = "Check10_011_1"
+
+[[lean_lib]]
+name = "Check10_011_2"
+
+[[lean_lib]]
+name = "Check10_012_0"
+
+[[lean_lib]]
+name = "Check10_013_0"
+
+[[lean_lib]]
+name = "Check10_014_0"
+
+[[lean_lib]]
+name = "Check10_022_0"
+
+[[lean_lib]]
+name = "Check10_023_0"
+
+[[lean_lib]]
+name = "Check10_024_0"
+
+[[lean_lib]]
+name = "Check10_033_0"
+
+[[lean_lib]]
+name = "Check10_034_0"
+
+[[lean_lib]]
+name = "Check10_044_0"
+
+[[lean_lib]]
+name = "Check10_111_0"
+
+[[lean_lib]]
+name = "Check10_111_1"
+
+[[lean_lib]]
+name = "Check10_111_2"
+
+[[lean_lib]]
+name = "Check10_112_0"
+
+[[lean_lib]]
+name = "Check10_112_1"
+
+[[lean_lib]]
+name = "Check10_113_0"
+
+[[lean_lib]]
+name = "Check10_114_0"
+
+[[lean_lib]]
+name = "Check10_122_0"
+
+[[lean_lib]]
+name = "Check10_122_1"
+
+[[lean_lib]]
+name = "Check10_123_0"
+
+[[lean_lib]]
+name = "Check10_124_0"
+
+[[lean_lib]]
+name = "Check10_133_0"
+
+[[lean_lib]]
+name = "Check10_134_0"
+
+[[lean_lib]]
+name = "Check10_144_0"
+
+[[lean_lib]]
+name = "Check10_222_0"
+
+[[lean_lib]]
+name = "Check10_222_1"
+
+[[lean_lib]]
+name = "Check10_223_0"
+
+[[lean_lib]]
+name = "Check10_224_0"
+
+[[lean_lib]]
+name = "Check10_233_0"
+
+[[lean_lib]]
+name = "Check10_234_0"
+
+[[lean_lib]]
+name = "Check10_244_0"
+
+[[lean_lib]]
+name = "Check10_333_0"
+
+[[lean_lib]]
+name = "Check10_334_0"
+
+[[lean_lib]]
+name = "Check10_344_0"
+
+[[lean_lib]]
+name = "Check10_444_0"
+
+[[lean_lib]]
+name = "Chunks"
+
+[[lean_lib]]
+name = "Close10_000_0"
+
+[[lean_lib]]
+name = "Close10_000_1"
+
+[[lean_lib]]
+name = "Close10_000_10"
+
+[[lean_lib]]
+name = "Close10_000_11"
+
+[[lean_lib]]
+name = "Close10_000_12"
+
+[[lean_lib]]
+name = "Close10_000_13"
+
+[[lean_lib]]
+name = "Close10_000_14"
+
+[[lean_lib]]
+name = "Close10_000_15"
+
+[[lean_lib]]
+name = "Close10_000_16"
+
+[[lean_lib]]
+name = "Close10_000_2"
+
+[[lean_lib]]
+name = "Close10_000_3"
+
+[[lean_lib]]
+name = "Close10_000_4"
+
+[[lean_lib]]
+name = "Close10_000_5"
+
+[[lean_lib]]
+name = "Close10_000_6"
+
+[[lean_lib]]
+name = "Close10_000_7"
+
+[[lean_lib]]
+name = "Close10_000_8"
+
+[[lean_lib]]
+name = "Close10_000_9"
+
+[[lean_lib]]
+name = "Close10_001_0"
+
+[[lean_lib]]
+name = "Close10_001_1"
+
+[[lean_lib]]
+name = "Close10_001_2"
+
+[[lean_lib]]
+name = "Close10_001_3"
+
+[[lean_lib]]
+name = "Close10_002_0"
+
+[[lean_lib]]
+name = "Close10_002_1"
+
+[[lean_lib]]
+name = "Close10_003_0"
+
+[[lean_lib]]
+name = "Close10_004_0"
+
+[[lean_lib]]
+name = "Close10_011_0"
+
+[[lean_lib]]
+name = "Close10_011_1"
+
+[[lean_lib]]
+name = "Close10_011_2"
+
+[[lean_lib]]
+name = "Close10_012_0"
+
+[[lean_lib]]
+name = "Close10_013_0"
+
+[[lean_lib]]
+name = "Close10_014_0"
+
+[[lean_lib]]
+name = "Close10_022_0"
+
+[[lean_lib]]
+name = "Close10_023_0"
+
+[[lean_lib]]
+name = "Close10_024_0"
+
+[[lean_lib]]
+name = "Close10_033_0"
+
+[[lean_lib]]
+name = "Close10_034_0"
+
+[[lean_lib]]
+name = "Close10_044_0"
+
+[[lean_lib]]
+name = "Close10_111_0"
+
+[[lean_lib]]
+name = "Close10_111_1"
+
+[[lean_lib]]
+name = "Close10_111_2"
+
+[[lean_lib]]
+name = "Close10_112_0"
+
+[[lean_lib]]
+name = "Close10_112_1"
+
+[[lean_lib]]
+name = "Close10_113_0"
+
+[[lean_lib]]
+name = "Close10_114_0"
+
+[[lean_lib]]
+name = "Close10_122_0"
+
+[[lean_lib]]
+name = "Close10_122_1"
+
+[[lean_lib]]
+name = "Close10_123_0"
+
+[[lean_lib]]
+name = "Close10_124_0"
+
+[[lean_lib]]
+name = "Close10_133_0"
+
+[[lean_lib]]
+name = "Close10_134_0"
+
+[[lean_lib]]
+name = "Close10_144_0"
+
+[[lean_lib]]
+name = "Close10_222_0"
+
+[[lean_lib]]
+name = "Close10_222_1"
+
+[[lean_lib]]
+name = "Close10_223_0"
+
+[[lean_lib]]
+name = "Close10_224_0"
+
+[[lean_lib]]
+name = "Close10_233_0"
+
+[[lean_lib]]
+name = "Close10_234_0"
+
+[[lean_lib]]
+name = "Close10_244_0"
+
+[[lean_lib]]
+name = "Close10_333_0"
+
+[[lean_lib]]
+name = "Close10_334_0"
+
+[[lean_lib]]
+name = "Close10_344_0"
+
+[[lean_lib]]
+name = "Close10_444_0"
+
+[[lean_lib]]
+name = "Compute"
+
+[[lean_lib]]
+name = "Distinct"
+
+[[lean_lib]]
+name = "Dual"
+
+[[lean_lib]]
+name = "DualBudget"
+
+[[lean_lib]]
+name = "DualLinear"
+
+[[lean_lib]]
+name = "DualPack"
+
+[[lean_lib]]
+name = "FastTally"
+
+[[lean_lib]]
+name = "FastTriple"
+
+[[lean_lib]]
+name = "FlatInc10"
+
+[[lean_lib]]
+name = "Forced"
+
+[[lean_lib]]
+name = "ForcedBlock"
+
+[[lean_lib]]
+name = "Full10"
+
+[[lean_lib]]
+name = "Gate"
+
+[[lean_lib]]
+name = "Geometry"
+
+[[lean_lib]]
+name = "Height10_000"
+
+[[lean_lib]]
+name = "Height10_001"
+
+[[lean_lib]]
+name = "Height10_002"
+
+[[lean_lib]]
+name = "Height10_003"
+
+[[lean_lib]]
+name = "Height10_004"
+
+[[lean_lib]]
+name = "Height10_011"
+
+[[lean_lib]]
+name = "Height10_012"
+
+[[lean_lib]]
+name = "Height10_013"
+
+[[lean_lib]]
+name = "Height10_014"
+
+[[lean_lib]]
+name = "Height10_022"
+
+[[lean_lib]]
+name = "Height10_023"
+
+[[lean_lib]]
+name = "Height10_024"
+
+[[lean_lib]]
+name = "Height10_033"
+
+[[lean_lib]]
+name = "Height10_034"
+
+[[lean_lib]]
+name = "Height10_044"
+
+[[lean_lib]]
+name = "Height10_111"
+
+[[lean_lib]]
+name = "Height10_112"
+
+[[lean_lib]]
+name = "Height10_113"
+
+[[lean_lib]]
+name = "Height10_114"
+
+[[lean_lib]]
+name = "Height10_122"
+
+[[lean_lib]]
+name = "Height10_123"
+
+[[lean_lib]]
+name = "Height10_124"
+
+[[lean_lib]]
+name = "Height10_133"
+
+[[lean_lib]]
+name = "Height10_134"
+
+[[lean_lib]]
+name = "Height10_144"
+
+[[lean_lib]]
+name = "Height10_222"
+
+[[lean_lib]]
+name = "Height10_223"
+
+[[lean_lib]]
+name = "Height10_224"
+
+[[lean_lib]]
+name = "Height10_233"
+
+[[lean_lib]]
+name = "Height10_234"
+
+[[lean_lib]]
+name = "Height10_244"
+
+[[lean_lib]]
+name = "Height10_333"
+
+[[lean_lib]]
+name = "Height10_334"
+
+[[lean_lib]]
+name = "Height10_344"
+
+[[lean_lib]]
+name = "Height10_444"
+
+[[lean_lib]]
+name = "Inc10"
+
+[[lean_lib]]
+name = "Incidence"
+
+[[lean_lib]]
+name = "Join10_000"
+
+[[lean_lib]]
+name = "Join10_001"
+
+[[lean_lib]]
+name = "Join10_002"
+
+[[lean_lib]]
+name = "Join10_003"
+
+[[lean_lib]]
+name = "Join10_004"
+
+[[lean_lib]]
+name = "Join10_011"
+
+[[lean_lib]]
+name = "Join10_012"
+
+[[lean_lib]]
+name = "Join10_013"
+
+[[lean_lib]]
+name = "Join10_014"
+
+[[lean_lib]]
+name = "Join10_022"
+
+[[lean_lib]]
+name = "Join10_023"
+
+[[lean_lib]]
+name = "Join10_024"
+
+[[lean_lib]]
+name = "Join10_033"
+
+[[lean_lib]]
+name = "Join10_034"
+
+[[lean_lib]]
+name = "Join10_044"
+
+[[lean_lib]]
+name = "Join10_111"
+
+[[lean_lib]]
+name = "Join10_112"
+
+[[lean_lib]]
+name = "Join10_113"
+
+[[lean_lib]]
+name = "Join10_114"
+
+[[lean_lib]]
+name = "Join10_122"
+
+[[lean_lib]]
+name = "Join10_123"
+
+[[lean_lib]]
+name = "Join10_124"
+
+[[lean_lib]]
+name = "Join10_133"
+
+[[lean_lib]]
+name = "Join10_134"
+
+[[lean_lib]]
+name = "Join10_144"
+
+[[lean_lib]]
+name = "Join10_222"
+
+[[lean_lib]]
+name = "Join10_223"
+
+[[lean_lib]]
+name = "Join10_224"
+
+[[lean_lib]]
+name = "Join10_233"
+
+[[lean_lib]]
+name = "Join10_234"
+
+[[lean_lib]]
+name = "Join10_244"
+
+[[lean_lib]]
+name = "Join10_333"
+
+[[lean_lib]]
+name = "Join10_334"
+
+[[lean_lib]]
+name = "Join10_344"
+
+[[lean_lib]]
+name = "Join10_444"
+
+[[lean_lib]]
+name = "LaneLit"
+
+[[lean_lib]]
+name = "LayerFast"
+
+[[lean_lib]]
+name = "Lines10"
+
+[[lean_lib]]
+name = "MaskOps"
+
+[[lean_lib]]
+name = "Match10_000_0"
+
+[[lean_lib]]
+name = "Match10_000_1"
+
+[[lean_lib]]
+name = "Match10_000_10"
+
+[[lean_lib]]
+name = "Match10_000_11"
+
+[[lean_lib]]
+name = "Match10_000_12"
+
+[[lean_lib]]
+name = "Match10_000_13"
+
+[[lean_lib]]
+name = "Match10_000_14"
+
+[[lean_lib]]
+name = "Match10_000_15"
+
+[[lean_lib]]
+name = "Match10_000_16"
+
+[[lean_lib]]
+name = "Match10_000_2"
+
+[[lean_lib]]
+name = "Match10_000_3"
+
+[[lean_lib]]
+name = "Match10_000_4"
+
+[[lean_lib]]
+name = "Match10_000_5"
+
+[[lean_lib]]
+name = "Match10_000_6"
+
+[[lean_lib]]
+name = "Match10_000_7"
+
+[[lean_lib]]
+name = "Match10_000_8"
+
+[[lean_lib]]
+name = "Match10_000_9"
+
+[[lean_lib]]
+name = "Match10_001_0"
+
+[[lean_lib]]
+name = "Match10_001_1"
+
+[[lean_lib]]
+name = "Match10_001_2"
+
+[[lean_lib]]
+name = "Match10_001_3"
+
+[[lean_lib]]
+name = "Match10_002_0"
+
+[[lean_lib]]
+name = "Match10_002_1"
+
+[[lean_lib]]
+name = "Match10_003_0"
+
+[[lean_lib]]
+name = "Match10_004_0"
+
+[[lean_lib]]
+name = "Match10_011_0"
+
+[[lean_lib]]
+name = "Match10_011_1"
+
+[[lean_lib]]
+name = "Match10_011_2"
+
+[[lean_lib]]
+name = "Match10_012_0"
+
+[[lean_lib]]
+name = "Match10_013_0"
+
+[[lean_lib]]
+name = "Match10_014_0"
+
+[[lean_lib]]
+name = "Match10_022_0"
+
+[[lean_lib]]
+name = "Match10_023_0"
+
+[[lean_lib]]
+name = "Match10_024_0"
+
+[[lean_lib]]
+name = "Match10_033_0"
+
+[[lean_lib]]
+name = "Match10_034_0"
+
+[[lean_lib]]
+name = "Match10_044_0"
+
+[[lean_lib]]
+name = "Match10_111_0"
+
+[[lean_lib]]
+name = "Match10_111_1"
+
+[[lean_lib]]
+name = "Match10_111_2"
+
+[[lean_lib]]
+name = "Match10_112_0"
+
+[[lean_lib]]
+name = "Match10_112_1"
+
+[[lean_lib]]
+name = "Match10_113_0"
+
+[[lean_lib]]
+name = "Match10_114_0"
+
+[[lean_lib]]
+name = "Match10_122_0"
+
+[[lean_lib]]
+name = "Match10_122_1"
+
+[[lean_lib]]
+name = "Match10_123_0"
+
+[[lean_lib]]
+name = "Match10_124_0"
+
+[[lean_lib]]
+name = "Match10_133_0"
+
+[[lean_lib]]
+name = "Match10_134_0"
+
+[[lean_lib]]
+name = "Match10_144_0"
+
+[[lean_lib]]
+name = "Match10_222_0"
+
+[[lean_lib]]
+name = "Match10_222_1"
+
+[[lean_lib]]
+name = "Match10_223_0"
+
+[[lean_lib]]
+name = "Match10_224_0"
+
+[[lean_lib]]
+name = "Match10_233_0"
+
+[[lean_lib]]
+name = "Match10_234_0"
+
+[[lean_lib]]
+name = "Match10_244_0"
+
+[[lean_lib]]
+name = "Match10_333_0"
+
+[[lean_lib]]
+name = "Match10_334_0"
+
+[[lean_lib]]
+name = "Match10_344_0"
+
+[[lean_lib]]
+name = "Match10_444_0"
+
+[[lean_lib]]
+name = "MatchCount"
+
+[[lean_lib]]
+name = "MatchPack"
+
+[[lean_lib]]
+name = "MatchTally"
+
+[[lean_lib]]
+name = "P10S0"
+
+[[lean_lib]]
+name = "P10S0B0"
+
+[[lean_lib]]
+name = "P10S1"
+
+[[lean_lib]]
+name = "P10S10"
+
+[[lean_lib]]
+name = "P10S10B0"
+
+[[lean_lib]]
+name = "P10S1B0"
+
+[[lean_lib]]
+name = "P10S2"
+
+[[lean_lib]]
+name = "P10S2B0"
+
+[[lean_lib]]
+name = "P10S3"
+
+[[lean_lib]]
+name = "P10S3B0"
+
+[[lean_lib]]
+name = "P10S4"
+
+[[lean_lib]]
+name = "P10S4B0"
+
+[[lean_lib]]
+name = "P10S4B2"
+
+[[lean_lib]]
+name = "P10S4B4"
+
+[[lean_lib]]
+name = "P10S4B6"
+
+[[lean_lib]]
+name = "P10S4B8"
+
+[[lean_lib]]
+name = "P10S5"
+
+[[lean_lib]]
+name = "P10S5B0"
+
+[[lean_lib]]
+name = "P10S5B10"
+
+[[lean_lib]]
+name = "P10S5B12"
+
+[[lean_lib]]
+name = "P10S5B14"
+
+[[lean_lib]]
+name = "P10S5B2"
+
+[[lean_lib]]
+name = "P10S5B4"
+
+[[lean_lib]]
+name = "P10S5B6"
+
+[[lean_lib]]
+name = "P10S5B8"
+
+[[lean_lib]]
+name = "P10S6"
+
+[[lean_lib]]
+name = "P10S6B0"
+
+[[lean_lib]]
+name = "P10S6B2"
+
+[[lean_lib]]
+name = "P10S7"
+
+[[lean_lib]]
+name = "P10S7B0"
+
+[[lean_lib]]
+name = "P10S8"
+
+[[lean_lib]]
+name = "P10S8B0"
+
+[[lean_lib]]
+name = "P10S9"
+
+[[lean_lib]]
+name = "P10S9B0"
+
+[[lean_lib]]
+name = "PackLit"
+
+[[lean_lib]]
+name = "Planar10"
+
+[[lean_lib]]
+name = "Population"
+
+[[lean_lib]]
+name = "Prior10"
+
+[[lean_lib]]
+name = "Proof"
+
+[[lean_lib]]
+name = "Reject"
+
+[[lean_lib]]
+name = "Reject10_000_0"
+
+[[lean_lib]]
+name = "Reject10_000_1"
+
+[[lean_lib]]
+name = "Reject10_000_10"
+
+[[lean_lib]]
+name = "Reject10_000_11"
+
+[[lean_lib]]
+name = "Reject10_000_12"
+
+[[lean_lib]]
+name = "Reject10_000_13"
+
+[[lean_lib]]
+name = "Reject10_000_14"
+
+[[lean_lib]]
+name = "Reject10_000_15"
+
+[[lean_lib]]
+name = "Reject10_000_16"
+
+[[lean_lib]]
+name = "Reject10_000_2"
+
+[[lean_lib]]
+name = "Reject10_000_3"
+
+[[lean_lib]]
+name = "Reject10_000_4"
+
+[[lean_lib]]
+name = "Reject10_000_5"
+
+[[lean_lib]]
+name = "Reject10_000_6"
+
+[[lean_lib]]
+name = "Reject10_000_7"
+
+[[lean_lib]]
+name = "Reject10_000_8"
+
+[[lean_lib]]
+name = "Reject10_000_9"
+
+[[lean_lib]]
+name = "Reject10_001_0"
+
+[[lean_lib]]
+name = "Reject10_001_1"
+
+[[lean_lib]]
+name = "Reject10_001_2"
+
+[[lean_lib]]
+name = "Reject10_001_3"
+
+[[lean_lib]]
+name = "Reject10_002_0"
+
+[[lean_lib]]
+name = "Reject10_002_1"
+
+[[lean_lib]]
+name = "Reject10_003_0"
+
+[[lean_lib]]
+name = "Reject10_004_0"
+
+[[lean_lib]]
+name = "Reject10_011_0"
+
+[[lean_lib]]
+name = "Reject10_011_1"
+
+[[lean_lib]]
+name = "Reject10_011_2"
+
+[[lean_lib]]
+name = "Reject10_012_0"
+
+[[lean_lib]]
+name = "Reject10_013_0"
+
+[[lean_lib]]
+name = "Reject10_014_0"
+
+[[lean_lib]]
+name = "Reject10_022_0"
+
+[[lean_lib]]
+name = "Reject10_023_0"
+
+[[lean_lib]]
+name = "Reject10_024_0"
+
+[[lean_lib]]
+name = "Reject10_033_0"
+
+[[lean_lib]]
+name = "Reject10_034_0"
+
+[[lean_lib]]
+name = "Reject10_044_0"
+
+[[lean_lib]]
+name = "Reject10_111_0"
+
+[[lean_lib]]
+name = "Reject10_111_1"
+
+[[lean_lib]]
+name = "Reject10_111_2"
+
+[[lean_lib]]
+name = "Reject10_112_0"
+
+[[lean_lib]]
+name = "Reject10_112_1"
+
+[[lean_lib]]
+name = "Reject10_113_0"
+
+[[lean_lib]]
+name = "Reject10_114_0"
+
+[[lean_lib]]
+name = "Reject10_122_0"
+
+[[lean_lib]]
+name = "Reject10_122_1"
+
+[[lean_lib]]
+name = "Reject10_123_0"
+
+[[lean_lib]]
+name = "Reject10_124_0"
+
+[[lean_lib]]
+name = "Reject10_133_0"
+
+[[lean_lib]]
+name = "Reject10_134_0"
+
+[[lean_lib]]
+name = "Reject10_144_0"
+
+[[lean_lib]]
+name = "Reject10_222_0"
+
+[[lean_lib]]
+name = "Reject10_222_1"
+
+[[lean_lib]]
+name = "Reject10_223_0"
+
+[[lean_lib]]
+name = "Reject10_224_0"
+
+[[lean_lib]]
+name = "Reject10_233_0"
+
+[[lean_lib]]
+name = "Reject10_234_0"
+
+[[lean_lib]]
+name = "Reject10_244_0"
+
+[[lean_lib]]
+name = "Reject10_333_0"
+
+[[lean_lib]]
+name = "Reject10_334_0"
+
+[[lean_lib]]
+name = "Reject10_344_0"
+
+[[lean_lib]]
+name = "Reject10_444_0"
+
+[[lean_lib]]
+name = "Result10"
+
+[[lean_lib]]
+name = "RollingOrder"
+
+[[lean_lib]]
+name = "Route"
+
+[[lean_lib]]
+name = "Rules10"
+
+[[lean_lib]]
+name = "Ruling"
+
+[[lean_lib]]
+name = "Seal"
+
+[[lean_lib]]
+name = "Select10_000_0"
+
+[[lean_lib]]
+name = "Select10_000_1"
+
+[[lean_lib]]
+name = "Select10_000_10"
+
+[[lean_lib]]
+name = "Select10_000_11"
+
+[[lean_lib]]
+name = "Select10_000_12"
+
+[[lean_lib]]
+name = "Select10_000_13"
+
+[[lean_lib]]
+name = "Select10_000_14"
+
+[[lean_lib]]
+name = "Select10_000_15"
+
+[[lean_lib]]
+name = "Select10_000_16"
+
+[[lean_lib]]
+name = "Select10_000_2"
+
+[[lean_lib]]
+name = "Select10_000_3"
+
+[[lean_lib]]
+name = "Select10_000_4"
+
+[[lean_lib]]
+name = "Select10_000_5"
+
+[[lean_lib]]
+name = "Select10_000_6"
+
+[[lean_lib]]
+name = "Select10_000_7"
+
+[[lean_lib]]
+name = "Select10_000_8"
+
+[[lean_lib]]
+name = "Select10_000_9"
+
+[[lean_lib]]
+name = "Select10_001_0"
+
+[[lean_lib]]
+name = "Select10_001_1"
+
+[[lean_lib]]
+name = "Select10_001_2"
+
+[[lean_lib]]
+name = "Select10_001_3"
+
+[[lean_lib]]
+name = "Select10_002_0"
+
+[[lean_lib]]
+name = "Select10_002_1"
+
+[[lean_lib]]
+name = "Select10_003_0"
+
+[[lean_lib]]
+name = "Select10_004_0"
+
+[[lean_lib]]
+name = "Select10_011_0"
+
+[[lean_lib]]
+name = "Select10_011_1"
+
+[[lean_lib]]
+name = "Select10_011_2"
+
+[[lean_lib]]
+name = "Select10_012_0"
+
+[[lean_lib]]
+name = "Select10_013_0"
+
+[[lean_lib]]
+name = "Select10_014_0"
+
+[[lean_lib]]
+name = "Select10_022_0"
+
+[[lean_lib]]
+name = "Select10_023_0"
+
+[[lean_lib]]
+name = "Select10_024_0"
+
+[[lean_lib]]
+name = "Select10_033_0"
+
+[[lean_lib]]
+name = "Select10_034_0"
+
+[[lean_lib]]
+name = "Select10_044_0"
+
+[[lean_lib]]
+name = "Select10_111_0"
+
+[[lean_lib]]
+name = "Select10_111_1"
+
+[[lean_lib]]
+name = "Select10_111_2"
+
+[[lean_lib]]
+name = "Select10_112_0"
+
+[[lean_lib]]
+name = "Select10_112_1"
+
+[[lean_lib]]
+name = "Select10_113_0"
+
+[[lean_lib]]
+name = "Select10_114_0"
+
+[[lean_lib]]
+name = "Select10_122_0"
+
+[[lean_lib]]
+name = "Select10_122_1"
+
+[[lean_lib]]
+name = "Select10_123_0"
+
+[[lean_lib]]
+name = "Select10_124_0"
+
+[[lean_lib]]
+name = "Select10_133_0"
+
+[[lean_lib]]
+name = "Select10_134_0"
+
+[[lean_lib]]
+name = "Select10_144_0"
+
+[[lean_lib]]
+name = "Select10_222_0"
+
+[[lean_lib]]
+name = "Select10_222_1"
+
+[[lean_lib]]
+name = "Select10_223_0"
+
+[[lean_lib]]
+name = "Select10_224_0"
+
+[[lean_lib]]
+name = "Select10_233_0"
+
+[[lean_lib]]
+name = "Select10_234_0"
+
+[[lean_lib]]
+name = "Select10_244_0"
+
+[[lean_lib]]
+name = "Select10_333_0"
+
+[[lean_lib]]
+name = "Select10_334_0"
+
+[[lean_lib]]
+name = "Select10_344_0"
+
+[[lean_lib]]
+name = "Select10_444_0"
+
+[[lean_lib]]
+name = "SelectorChunks"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "SparseLit"
+
+[[lean_lib]]
+name = "Stage"
+
+[[lean_lib]]
+name = "Tally10R0"
+
+[[lean_lib]]
+name = "Tally10R1"
+
+[[lean_lib]]
+name = "Tally10R2"
+
+[[lean_lib]]
+name = "Tally10R3"
+
+[[lean_lib]]
+name = "Tally10R4"
+
+[[lean_lib]]
+name = "UpperCounts"
+
+[[lean_lib]]
+name = "Validate"
+
+[[lean_lib]]
+name = "Weights10_000_0"
+
+[[lean_lib]]
+name = "Weights10_000_1"
+
+[[lean_lib]]
+name = "Weights10_000_10"
+
+[[lean_lib]]
+name = "Weights10_000_11"
+
+[[lean_lib]]
+name = "Weights10_000_12"
+
+[[lean_lib]]
+name = "Weights10_000_13"
+
+[[lean_lib]]
+name = "Weights10_000_14"
+
+[[lean_lib]]
+name = "Weights10_000_15"
+
+[[lean_lib]]
+name = "Weights10_000_16"
+
+[[lean_lib]]
+name = "Weights10_000_2"
+
+[[lean_lib]]
+name = "Weights10_000_3"
+
+[[lean_lib]]
+name = "Weights10_000_4"
+
+[[lean_lib]]
+name = "Weights10_000_5"
+
+[[lean_lib]]
+name = "Weights10_000_6"
+
+[[lean_lib]]
+name = "Weights10_000_7"
+
+[[lean_lib]]
+name = "Weights10_000_8"
+
+[[lean_lib]]
+name = "Weights10_000_9"
+
+[[lean_lib]]
+name = "Weights10_001_0"
+
+[[lean_lib]]
+name = "Weights10_001_1"
+
+[[lean_lib]]
+name = "Weights10_001_2"
+
+[[lean_lib]]
+name = "Weights10_001_3"
+
+[[lean_lib]]
+name = "Weights10_002_0"
+
+[[lean_lib]]
+name = "Weights10_002_1"
+
+[[lean_lib]]
+name = "Weights10_003_0"
+
+[[lean_lib]]
+name = "Weights10_004_0"
+
+[[lean_lib]]
+name = "Weights10_011_0"
+
+[[lean_lib]]
+name = "Weights10_011_1"
+
+[[lean_lib]]
+name = "Weights10_011_2"
+
+[[lean_lib]]
+name = "Weights10_012_0"
+
+[[lean_lib]]
+name = "Weights10_013_0"
+
+[[lean_lib]]
+name = "Weights10_014_0"
+
+[[lean_lib]]
+name = "Weights10_022_0"
+
+[[lean_lib]]
+name = "Weights10_023_0"
+
+[[lean_lib]]
+name = "Weights10_024_0"
+
+[[lean_lib]]
+name = "Weights10_033_0"
+
+[[lean_lib]]
+name = "Weights10_034_0"
+
+[[lean_lib]]
+name = "Weights10_044_0"
+
+[[lean_lib]]
+name = "Weights10_111_0"
+
+[[lean_lib]]
+name = "Weights10_111_1"
+
+[[lean_lib]]
+name = "Weights10_111_2"
+
+[[lean_lib]]
+name = "Weights10_112_0"
+
+[[lean_lib]]
+name = "Weights10_112_1"
+
+[[lean_lib]]
+name = "Weights10_113_0"
+
+[[lean_lib]]
+name = "Weights10_114_0"
+
+[[lean_lib]]
+name = "Weights10_122_0"
+
+[[lean_lib]]
+name = "Weights10_122_1"
+
+[[lean_lib]]
+name = "Weights10_123_0"
+
+[[lean_lib]]
+name = "Weights10_124_0"
+
+[[lean_lib]]
+name = "Weights10_133_0"
+
+[[lean_lib]]
+name = "Weights10_134_0"
+
+[[lean_lib]]
+name = "Weights10_144_0"
+
+[[lean_lib]]
+name = "Weights10_222_0"
+
+[[lean_lib]]
+name = "Weights10_222_1"
+
+[[lean_lib]]
+name = "Weights10_223_0"
+
+[[lean_lib]]
+name = "Weights10_224_0"
+
+[[lean_lib]]
+name = "Weights10_233_0"
+
+[[lean_lib]]
+name = "Weights10_234_0"
+
+[[lean_lib]]
+name = "Weights10_244_0"
+
+[[lean_lib]]
+name = "Weights10_333_0"
+
+[[lean_lib]]
+name = "Weights10_334_0"
+
+[[lean_lib]]
+name = "Weights10_344_0"
+
+[[lean_lib]]
+name = "Weights10_444_0"
+
+[[lean_lib]]
+name = "Wire10_000_0"
+
+[[lean_lib]]
+name = "Wire10_000_1"
+
+[[lean_lib]]
+name = "Wire10_000_10"
+
+[[lean_lib]]
+name = "Wire10_000_11"
+
+[[lean_lib]]
+name = "Wire10_000_12"
+
+[[lean_lib]]
+name = "Wire10_000_13"
+
+[[lean_lib]]
+name = "Wire10_000_14"
+
+[[lean_lib]]
+name = "Wire10_000_15"
+
+[[lean_lib]]
+name = "Wire10_000_16"
+
+[[lean_lib]]
+name = "Wire10_000_2"
+
+[[lean_lib]]
+name = "Wire10_000_3"
+
+[[lean_lib]]
+name = "Wire10_000_4"
+
+[[lean_lib]]
+name = "Wire10_000_5"
+
+[[lean_lib]]
+name = "Wire10_000_6"
+
+[[lean_lib]]
+name = "Wire10_000_7"
+
+[[lean_lib]]
+name = "Wire10_000_8"
+
+[[lean_lib]]
+name = "Wire10_000_9"
+
+[[lean_lib]]
+name = "Wire10_001_0"
+
+[[lean_lib]]
+name = "Wire10_001_1"
+
+[[lean_lib]]
+name = "Wire10_001_2"
+
+[[lean_lib]]
+name = "Wire10_001_3"
+
+[[lean_lib]]
+name = "Wire10_002_0"
+
+[[lean_lib]]
+name = "Wire10_002_1"
+
+[[lean_lib]]
+name = "Wire10_003_0"
+
+[[lean_lib]]
+name = "Wire10_004_0"
+
+[[lean_lib]]
+name = "Wire10_011_0"
+
+[[lean_lib]]
+name = "Wire10_011_1"
+
+[[lean_lib]]
+name = "Wire10_011_2"
+
+[[lean_lib]]
+name = "Wire10_012_0"
+
+[[lean_lib]]
+name = "Wire10_013_0"
+
+[[lean_lib]]
+name = "Wire10_014_0"
+
+[[lean_lib]]
+name = "Wire10_022_0"
+
+[[lean_lib]]
+name = "Wire10_023_0"
+
+[[lean_lib]]
+name = "Wire10_024_0"
+
+[[lean_lib]]
+name = "Wire10_033_0"
+
+[[lean_lib]]
+name = "Wire10_034_0"
+
+[[lean_lib]]
+name = "Wire10_044_0"
+
+[[lean_lib]]
+name = "Wire10_111_0"
+
+[[lean_lib]]
+name = "Wire10_111_1"
+
+[[lean_lib]]
+name = "Wire10_111_2"
+
+[[lean_lib]]
+name = "Wire10_112_0"
+
+[[lean_lib]]
+name = "Wire10_112_1"
+
+[[lean_lib]]
+name = "Wire10_113_0"
+
+[[lean_lib]]
+name = "Wire10_114_0"
+
+[[lean_lib]]
+name = "Wire10_122_0"
+
+[[lean_lib]]
+name = "Wire10_122_1"
+
+[[lean_lib]]
+name = "Wire10_123_0"
+
+[[lean_lib]]
+name = "Wire10_124_0"
+
+[[lean_lib]]
+name = "Wire10_133_0"
+
+[[lean_lib]]
+name = "Wire10_134_0"
+
+[[lean_lib]]
+name = "Wire10_144_0"
+
+[[lean_lib]]
+name = "Wire10_222_0"
+
+[[lean_lib]]
+name = "Wire10_222_1"
+
+[[lean_lib]]
+name = "Wire10_223_0"
+
+[[lean_lib]]
+name = "Wire10_224_0"
+
+[[lean_lib]]
+name = "Wire10_233_0"
+
+[[lean_lib]]
+name = "Wire10_234_0"
+
+[[lean_lib]]
+name = "Wire10_244_0"
+
+[[lean_lib]]
+name = "Wire10_333_0"
+
+[[lean_lib]]
+name = "Wire10_334_0"
+
+[[lean_lib]]
+name = "Wire10_344_0"
+
+[[lean_lib]]
+name = "Wire10_444_0"
+
+[[lean_lib]]
+name = "WireLit"
+
+[[lean_lib]]
+name = "WireProof"
